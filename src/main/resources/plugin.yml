@@ -1,0 +1,6 @@
+name: FastFactions
+version: '1.0-SNAPSHOT'
+main: com.obsydian.fastFactions.FastFactions
+api-version: '1.21'
+commands:
+  itemget:
